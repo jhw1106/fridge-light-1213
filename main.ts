@@ -1,5 +1,6 @@
-// The Cat Can't Lick a Spoon That Clean — original entry text, at most 160 characters,
-// written to /output/entry.txt for the make.fun gate and judge.
+// The Cat Can't Lick a Spoon That Clean — one line spoken by the fridge
+// light at 3 a.m.: leftover, excuse, breakfast blame, and a closing turn.
+// At most 160 characters, written to /output/entry.txt for the judge.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
